@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOP i HTOP - Primeri upotrebe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>TOP i HTOP</h1>
+        <p>Praktični primeri upotrebe u Linux operativnom sistemu</p>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="tema.html">O naredbama</a></li>
+                <li><a href="primeri.html">Primeri upotrebe</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Primer 1 – TOP naredba</h2>
+
+            <p>
+                Naredba TOP omogućava praćenje aktivnih procesa
+                i trenutnog opterećenja Linux sistema.
+                Pokretanjem ove naredbe u terminalu dobijamo
+                informacije o radu procesora, memoriji i procesima.
+            </p>
+
+            <figure>
+                <img src="slike/top.png" alt="Prikaz TOP naredbe u terminalu">
+                <figcaption>
+                    Slika 1 – Prikaz TOP naredbe u Linux terminalu.
+                </figcaption>
+            </figure>
+
+            <h3>Objašnjenje rezultata:</h3>
+
+            <p>
+                Nakon pokretanja naredbe TOP prikazuju se informacije
+                o vremenu rada sistema, broju aktivnih procesa,
+                opterećenju procesora i zauzeću memorije.
+            </p>
+
+            <p>
+                Za svaki proces mogu se videti njegov identifikacioni
+                broj (PID), korisnik koji ga pokreće, zauzeće
+                procesora i memorije.
+            </p>
+
+            <p>
+                Prikaz se automatski osvežava, pa korisnik može
+                da prati promene u radu sistema u realnom vremenu.
+            </p>
+        </section>
+
+        <section>
+            <h2>Primer 2 – HTOP naredba</h2>
+
+            <p>
+                Naredba HTOP predstavlja interaktivni alat za
+                praćenje procesa i resursa računara.
+                Ona pruža pregledniji i vizuelno organizovaniji
+                prikaz informacija u odnosu na TOP.
+            </p>
+
+            <figure>
+                <img src="slike/htop.png" alt="Prikaz HTOP naredbe u terminalu">
+                <figcaption>
+                    Slika 2 – Prikaz HTOP naredbe u Linux terminalu.
+                </figcaption>
+            </figure>
+
+            <h3>Objašnjenje rezultata:</h3>
+
+            <p>
+                Nakon pokretanja naredbe HTOP prikazuju se grafički
+                prikazi opterećenja procesora, zauzeća RAM memorije
+                i SWAP memorije.
+            </p>
+
+            <p>
+                Korisnik može pregledati aktivne procese,
+                sortirati ih prema različitim kriterijumima
+                i pratiti koliko sistemskih resursa koriste.
+            </p>
+
+            <p>
+                HTOP omogućava jednostavnije snalaženje pomoću
+                tastature i interaktivnih opcija.
+            </p>
+        </section>
+
+         <section>
+        <h2>Primer 3 - Jedno osvežavanje prikaza</h2>
+
+        <p>
+            Opcija -b pokreće TOP u režimu za obradu u pozadini,
+            dok -n 1 određuje da se prikaz osveži samo jednom.
+        </p>
+
+        <pre><code>top -b -n 1</code></pre>
+
+        <h3>Izlaz iz terminala:</h3>
+
+       <figure>
+                <img src="slike/top1.png" alt="Jedno osvežavanje prikaza">
+                <figcaption>
+                    Slika 3 – Prikaz TOP naredbe u Linux terminalu.
+                </figcaption>
+            </figure>
+    </section>
+
+    <section>
+        <h2>Primer 4 - Sortiranje prema korišćenju procesora</h2>
+
+        <p>
+            Ovom naredbom procesi se sortiraju prema
+            procentu korišćenja procesora.
+        </p>
+
+        <pre><code>top -b -n 1 -o %CPU</code></pre>
+
+        <h3>Izlaz iz terminala:</h3>
+
+        <figure>
+                <img src="slike/top2.png" alt="Sortiranje prema korišćenju procesora">
+                <figcaption>
+                    Slika 4 – Prikaz TOP naredbe u Linux terminalu.
+                </figcaption>
+            </figure>
+    </section>
+
+        <section>
+        <h2>Primer 5 - Kombinovanje TOP naredbe sa drugom naredbom</h2>
+
+        <p>
+            Pomoću znaka | (pipe) rezultat TOP naredbe
+            prosleđuje se naredbi head, koja prikazuje
+            samo prvih 15 redova.
+        </p>
+
+        <pre><code>top -b -n 1 | head -n 15</code></pre>
+
+        <h3>Izlaz iz terminala:</h3>
+
+        <figure>
+                <img src="slike/top3.png" alt="Kombinovanje TOP naredbe sa drugom naredbom">
+                <figcaption>
+                    Slika 5 – Prikaz TOP naredbe sa drugom naredbom u Linux terminalu.
+                </figcaption>
+            </figure>
+       </section>
+
+        <section>
+            <h2>Zaključak praktičnog primera</h2>
+
+            <p>
+                Na osnovu prikazanih primera može se zaključiti
+                da obe naredbe omogućavaju praćenje rada Linux
+                sistema i njegovih aktivnih procesa.
+            </p>
+
+            <p>
+                TOP je jednostavan alat koji prikazuje osnovne
+                informacije, dok HTOP pruža pregledniji i
+                interaktivniji način praćenja sistemskih resursa.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Veb sajt - Uvod u informatiku</p>
+        <p>Tema: T51 - TOP i HTOP</p>
+    </footer>
+
+</body>
+</html>

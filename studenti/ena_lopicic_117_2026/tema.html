@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOP i HTOP - O naredbama</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>TOP i HTOP</h1>
+        <p>Praćenje procesa u Linux operativnom sistemu</p>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="tema.html">O naredbama</a></li>
+                <li><a href="primeri.html">Primeri upotrebe</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Šta je TOP?</h2>
+
+            <p>
+                TOP je sistemska naredba u Linux operativnom sistemu
+                koja prikazuje aktivne procese i informacije o
+                korišćenju sistemskih resursa.
+            </p>
+
+            <p>
+                Pomoću ove naredbe možemo pratiti opterećenje
+                procesora, zauzeće memorije i procese koji se
+                trenutno izvršavaju.
+            </p>
+
+            <h3>Sintaksa</h3>
+
+            <pre><code>top [opcije]</code></pre>
+        </section>
+
+        <section>
+            <h2>Šta je HTOP?</h2>
+
+            <p>
+                HTOP je interaktivni alat za praćenje procesa
+                u Linux sistemu. Omogućava pregledniji prikaz
+                informacija u odnosu na TOP.
+            </p>
+
+            <p>
+                U njemu možemo jednostavno pregledati procese,
+                sortirati ih, pretraživati i pratiti opterećenje
+                procesorskih jezgara.
+            </p>
+
+            <h3>Sintaksa</h3>
+
+            <pre><code>htop [opcije]</code></pre>
+        </section>
+
+        <section>
+            <h2>Najčešće opcije</h2>
+
+            <table>
+                <tr>
+                    <th>Naredba</th>
+                    <th>Značenje</th>
+                    <th>Primer</th>
+                </tr>
+
+                <tr>
+                    <td>-b</td>
+                    <td>Pokreće TOP u režimu za obradu u pozadini.</td>
+                    <td><code>top -b</code></td>
+                </tr>
+
+                <tr>
+                    <td>-n</td>
+                    <td>Određuje broj osvežavanja prikaza.</td>
+                    <td><code>top -n 1</code></td>
+                </tr>
+
+                <tr>
+                    <td>-p</td>
+                    <td>Prikazuje proces sa određenim PID brojem.</td>
+                    <td><code>top -p 1234</code></td>
+                </tr>
+
+                <tr>
+                    <td>-u</td>
+                    <td>Prikazuje procese određenog korisnika.</td>
+                    <td><code>top -u korisnik</code></td>
+                </tr>
+
+                <tr>
+                    <td>-o</td>
+                    <td>Sortira procese prema izabranoj koloni.</td>
+                    <td><code>top -o %CPU</code></td>
+                </tr>
+
+                <tr>
+                   <td>-d</td>
+                   <td>Određuje interval osvežavanja kod TOP-a.</td>
+                   <td><code>top -d 2</code></td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Kako se koriste?</h2>
+
+            <p>
+                TOP se pokreće unošenjem naredbe <strong>top</strong>
+                u terminal. Prikaz se automatski osvežava, a
+                program se zatvara pritiskom na taster Q.
+            </p>
+
+            <p>
+                HTOP se pokreće unošenjem naredbe <strong>htop</strong>.
+                Njime se može upravljati pomoću tastature, a
+                program se zatvara pritiskom na F10 ili Q.
+            </p>
+        </section>
+
+        <section>
+            <h2>Česte greške</h2>
+
+            <ul>
+                <li>
+                    Naredba htop nije instalirana na sistemu.
+                </li>
+
+                <li>
+                    Korisnik unese pogrešno ime opcije.
+                </li>
+
+                <li>
+                    Pokušava se praćenje procesa koji više ne postoji.
+                </li>
+
+                <li>
+                    Korisnik ne zna kako da izađe iz interaktivnog prikaza.
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Srodne naredbe</h2>
+
+            <ul>
+                <li><strong>ps</strong> – prikazuje informacije o procesima.</li>
+                <li><strong>free</strong> – prikazuje zauzeće memorije.</li>
+                <li><strong>uptime</strong> – prikazuje koliko dugo sistem radi i opterećenje.</li>
+                <li><strong>kill</strong> – šalje signal određenom procesu.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Zvanična dokumentacija</h2>
+
+            <p>
+                Više informacija o naredbama može se pronaći
+                u njihovoj dokumentaciji:
+            </p>
+
+            <ul>
+                <li>
+                    <a href="https://man7.org/linux/man-pages/man1/top.1.html" target="_blank">
+                        TOP - zvanična man stranica
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://htop.dev/" target="_blank">
+                        HTOP - zvanični sajt
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Veb sajt- Uvod u informatiku</p>
+        <p>Tema: T51 - TOP i HTOP</p>
+    </footer>
+
+</body>
+</html>

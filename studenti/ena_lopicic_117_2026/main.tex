@@ -1,0 +1,343 @@
+\documentclass[10pt,a4paper]{article}
+
+% PODRSKA ZA CIRILICU
+\usepackage[utf8]{inputenc}
+\usepackage[T2A]{fontenc}
+\usepackage[serbianc]{babel}
+
+% PAKETI
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage[hypcap=false]{caption}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+% MARGINE
+\geometry{
+    left=2.2cm,
+    right=2.2cm,
+    top=2cm,
+    bottom=2cm
+}
+
+\setlength{\parindent}{0.5cm}
+\setlength{\parskip}{4pt}
+\renewcommand{\baselinestretch}{1.05}
+
+% BOJE
+\definecolor{plava}{RGB}{30,65,110}
+\definecolor{zelena}{RGB}{35,120,85}
+\definecolor{svetlosiva}{RGB}{245,245,245}
+
+% NASLOVI
+\titleformat{\section}
+{\normalfont\large\bfseries\color{plava}}
+{\thesection.}{0.5em}{}
+
+\titleformat{\subsection}
+{\normalfont\normalsize\bfseries}
+{\thesubsection.}{0.5em}{}
+
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\titlespacing*{\subsection}{0pt}{7pt}{3pt}
+
+% PRIKAZ KOMANDI
+\lstset{
+    basicstyle=\ttfamily\small,
+    backgroundcolor=\color{svetlosiva},
+    frame=single,
+    breaklines=true,
+    columns=fullflexible,
+    showstringspaces=false
+}
+
+% DEFINICIJA, TEOREMA I LEMA
+\newtheorem{definicija}{Дефиниција}
+\newtheorem{teorema}{Теорема}
+\newtheorem{lema}{Лема}
+
+% LINKOVI
+\hypersetup{
+    colorlinks=true,
+    linkcolor=plava,
+    urlcolor=zelena
+}
+
+\begin{document}
+
+%--------------------------------
+% NASLOVNA STRANA
+%--------------------------------
+
+\begin{titlepage}
+\begin{center}
+
+{\large\textbf{УНИВЕРЗИТЕТ У БЕОГРАДУ}}\\[0.2cm]
+{\large МАТЕМАТИЧКИ ФАКУЛТЕТ}
+
+\vspace{3cm}
+
+{\Huge\bfseries\color{plava} TOP И HTOP}
+
+\vspace{0.5cm}
+
+{\Large Праћење процеса у Linux оперативном систему}
+
+\vfill
+
+\begin{flushright}
+\textbf{Pадила:} Ена Лопичић\\
+\textbf{Број индекса:} 117/2026
+\end{flushright}
+
+\vfill
+
+{\today}
+
+\end{center}
+\end{titlepage}
+
+%--------------------------------
+% SADRZAJ
+%--------------------------------
+
+\tableofcontents
+
+\newpage
+
+%--------------------------------
+% GLAVNI DEO RADA
+%--------------------------------
+
+\section{Увод}
+
+Приликом рада на рачунару истовремено се извршава
+велики број програма. Сваки од њих користи одређене
+ресурсе рачунара, као што су процесор и радна меморија.
+Због тога је корисно имати увид у то шта се тренутно
+извршава и колико ресурса се користи.
+
+У Linux оперативном систему за ову намену могу се
+користити алати \textbf{TOP} и \textbf{HTOP}. Они
+приказују активне процесе и основне информације о
+оптерећењу система.
+
+\section{TOP алат}
+
+TOP је програм који се покреће из терминала и служи
+за праћење активних процеса. Након покретања приказује
+информације о процесору, меморији и процесима који
+су тренутно активни.
+
+Програм се покреће командом:
+
+\begin{lstlisting}
+top
+\end{lstlisting}
+
+У горњем делу приказа налазе се подаци о оптерећењу
+система и заузећу меморије, док се испод налази листа
+процеса.
+
+Неке од корисних команди у програму су:
+
+\begin{itemize}[noitemsep]
+    \item \textbf{P} -- сортирање процеса према коришћењу процесора;
+    \item \textbf{M} -- сортирање према заузећу меморије;
+    \item \textbf{Q} -- излазак из програма.
+\end{itemize}
+
+\subsection{Додатне опције}
+
+TOP има и могућност покретања са различитим опцијама.
+На пример:
+
+\begin{lstlisting}
+top -d 2
+\end{lstlisting}
+
+Ова команда поставља интервал освежавања приказа
+на две секунде.
+
+\section{HTOP алат}
+
+HTOP има исту основну намену као TOP, али пружа
+прегледнији и интерактивнији приказ. Поред информација
+о процесима, приказује и графичке показатеље коришћења
+процесора и меморије.
+
+Покреће се командом:
+
+\begin{lstlisting}
+htop
+\end{lstlisting}
+
+У програму се могу користити функцијски тастери
+за лакше управљање:
+
+\begin{description}[noitemsep]
+    \item[F3] претраживање процеса;
+    \item[F4] филтрирање процеса;
+    \item[F6] избор начина сортирања;
+    \item[F10] излазак из програма.
+\end{description}
+
+\subsection{Разлике између TOP и HTOP алата}
+
+Оба програма приказују сличне информације, али се
+разликују по изгледу и начину коришћења.
+
+\begin{table}[H]
+\centering
+\caption{Поређење TOP и HTOP алата}
+\begin{tabular}{|p{3cm}|p{4cm}|p{4cm}|}
+\hline
+\textbf{Особина} & \textbf{TOP} & \textbf{HTOP} \\
+\hline
+Приказ & Текстуални & У боји \\
+\hline
+Процеси & Активни & Активни \\
+\hline
+Меморија & Текстуално & Графички \\
+\hline
+Управљање & Тастатура & Интерактивно \\
+\hline
+\end{tabular}
+\end{table}
+
+\section{Практични примери}
+
+Један од начина да се прати рад система јесте
+покретање TOP алата са одређеним опцијама.
+
+На пример, команда:
+
+\begin{lstlisting}
+top -b -n 1
+\end{lstlisting}
+
+покреће TOP у пакетском режиму и приказује један
+извештај, без интерактивног освежавања екрана.
+
+За приказ одређеног броја првих редова може се
+користити:
+
+\begin{lstlisting}
+top -b -n 1 | head -n 15
+\end{lstlisting}
+
+Овом командом добија се краћи приказ информација
+из терминала.
+
+Пример дела излаза TOP програма:
+
+\begin{lstlisting}
+top - 18:42:10 up 2:15, 2 users, load average: 0.15
+Tasks: 120 total, 1 running, 119 sleeping
+%Cpu(s): 5.0 us, 2.0 sy, 93.0 id
+\end{lstlisting}
+
+Приказане вредности су само пример и могу се
+разликовати приликом стварног покретања програма.
+
+\subsection{Приказ алата у терминалу}
+
+На следећим сликама приказан је изглед TOP и HTOP
+алата приликом праћења процеса у Linux систему.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{slike/top.png}{
+    \includegraphics[width=0.85\textwidth,height=5cm,keepaspectratio]{slike/top.png}
+}{
+    \fbox{\parbox{0.75\textwidth}{\centering
+    Недостаје слика \texttt{slike/top.png}.\\
+    Додај датотеку у фасциклу \texttt{slike}.}}
+}
+\caption{Приказ TOP алата}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\IfFileExists{slike/htop.png}{
+    \includegraphics[width=0.85\textwidth,height=5cm,keepaspectratio]{slike/htop.png}
+}{
+    \fbox{\parbox{0.75\textwidth}{\centering
+    Недостаје слика \texttt{slike/htop.png}.\\
+    Додај датотеку у фасциклу \texttt{slike}.}}
+}
+\caption{Приказ HTOP алата}
+\end{figure}
+
+\clearpage
+\section{Математички приказ}
+
+Један од података који се може пратити јесте
+проценат искоришћења процесора. Он се може
+поједностављено израчунати на основу времена
+активности процесора.
+
+На пример, ако је процесор био активан 7 секунди
+током периода од 10 секунди, искоришћење износи
+$70\%$.
+
+Формула за овај прорачун је:
+
+\[
+P = \frac{t_{\text{активно}}}
+{t_{\text{укупно}}} \cdot 100\%
+\]
+
+У наведеном примеру добија се:
+
+\[
+P = \frac{7}{10} \cdot 100\% = 70\%
+\]
+
+Ово је поједностављен пример који објашњава
+начин израчунавања процента.
+
+\section{Дефиниција, теорема и лема}
+
+\begin{definicija}
+Процес је програм који се тренутно извршава у
+оперативном систему и за свој рад користи одређене
+системске ресурсе.
+\end{definicija}
+
+\begin{teorema}
+Ако се коначан скуп процеса поређа према опадајућем
+проценту коришћења процесора, процес са највећим
+процентом налази се на првом месту.
+\end{teorema}
+
+\begin{lema}
+Сваки процес који се извршава користи одређене
+ресурсе рачунара, као што су процесорско време
+и радна меморија.
+\end{lema}
+
+\section{Закључак}
+
+TOP и HTOP су корисни алати за праћење рада Linux
+оперативног система. Омогућавају кориснику да види
+који процеси су активни и колико оптерећују рачунар.
+
+TOP је једноставан за коришћење и пружа основне
+информације, док HTOP има прегледнији приказ и
+више могућности за интерактиван рад.
+
+\textcolor{zelena}{Оба алата олакшавају праћење процеса
+и разумевање начина на који оперативни систем
+користи ресурсе рачунара.}
+
+\textit{Праћење процеса је важно за разумевање рада
+оперативног система и његових ресурса.}
+
+\end{document}
