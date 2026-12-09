@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOP i HTOP - Primeri upotrebe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>TOP i HTOP</h1>
+        <p>Praktični primeri upotrebe u Linux operativnom sistemu</p>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="tema.html">O naredbama</a></li>
+                <li><a href="primeri.html">Primeri upotrebe</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Primer 1 – TOP naredba</h2>
+
+            <p>
+                Naredba TOP omogućava praćenje aktivnih procesa
+                i trenutnog opterećenja Linux sistema.
+                Pokretanjem ove naredbe u terminalu dobijamo
+                informacije o radu procesora, memoriji i procesima.
+            </p>
+
+            <h3>Komanda:</h3>
+
+            <pre><code>top</code></pre>
+
+            <figure>
+                <img src="slike/top.png" alt="Prikaz TOP naredbe u terminalu">
+                <figcaption>
+                    Slika 1 – Prikaz TOP naredbe u Linux terminalu.
+                </figcaption>
+            </figure>
+
+            <h3>Objašnjenje rezultata:</h3>
+
+            <p>
+                Nakon pokretanja naredbe TOP prikazuju se informacije
+                o vremenu rada sistema, broju aktivnih procesa,
+                opterećenju procesora i zauzeću memorije.
+            </p>
+
+            <p>
+                Za svaki proces mogu se videti njegov identifikacioni
+                broj (PID), korisnik koji ga pokreće, zauzeće
+                procesora i memorije.
+            </p>
+
+            <p>
+                Prikaz se automatski osvežava, pa korisnik može
+                da prati promene u radu sistema u realnom vremenu.
+            </p>
+
+            
+        </section>
+
+        <section>
+            <h2>Primer 2 – HTOP naredba</h2>
+
+            <p>
+                Naredba HTOP predstavlja interaktivni alat za
+                praćenje procesa i resursa računara.
+                Ona pruža pregledniji i vizuelno organizovaniji
+                prikaz informacija u odnosu na TOP.
+            </p>
+
+            <h3>Komanda:</h3>
+
+            <pre><code>htop</code></pre>
+
+            <figure>
+                <img src="slike/htop.png" alt="Prikaz HTOP naredbe u terminalu">
+                <figcaption>
+                    Slika 2 – Prikaz HTOP naredbe u Linux terminalu.
+                </figcaption>
+            </figure>
+
+            <h3>Objašnjenje rezultata:</h3>
+
+            <p>
+                Nakon pokretanja naredbe HTOP prikazuju se grafički
+                prikazi opterećenja procesora, zauzeća RAM memorije
+                i SWAP memorije.
+            </p>
+
+            <p>
+                Korisnik može pregledati aktivne procese,
+                sortirati ih prema različitim kriterijumima
+                i pratiti koliko sistemskih resursa koriste.
+            </p>
+
+            <p>
+                HTOP omogućava jednostavnije snalaženje pomoću
+                tastature i interaktivnih opcija.
+            </p>
+
+            
+        </section>
+
+        <section>
+            <h2>Primer 3 - Jedno osvežavanje prikaza</h2>
+
+            <p>
+                Opcija -b pokreće TOP u režimu za obradu u pozadini,
+                dok -n 1 određuje da se prikaz osveži samo jednom.
+            </p>
+
+            <pre><code>top -b -n 1</code></pre>
+
+            <h3>Izlaz iz terminala:</h3>
+
+            <pre><code>top - 18:46:35 up 2:44, 1 user, load average: 0.55, 0.60, 0.50
+             Tasks: 308 total, 1 running, 307 sleeping, 0 stopped, 0 zombie
+             %Cpu(s): 3.3 us, 2.2 sy, 0.0 ni, 94.4 id, 0.0 wa, 0.0 hi, 0.0 si, 0.0 st
+             MiB Mem : 11087.6 total, 619.8 free, 6192.8 used, 4817.2 buff/cache
+             MiB Swap: 4096.0 total, 4096.0 free, 0.0 used. 4894.8 avail Mem
+
+              PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+             3822 ena       20   0  388132  11624   7624 S   8.3   0.1   0:16.56 ibus-da+
+             7110 ena       20   0 4992824 509412 225396 S   8.3   4.5   5:49.15 spotify
+            12570 ena       20   0 3134524 485852 124152 S   8.3   4.3   0:15.44 Isolate+
+                1 root      20   0   26228  17044  11128 S   0.0   0.2   0:02.51 systemd
+                2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+                3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_wo+</code></pre>
+
+            <figure>
+                <img src="slike/top1.png" alt="Jedno osvežavanje prikaza">
+                <figcaption>
+                    Slika 3 – Prikaz TOP naredbe u Linux terminalu.
+                </figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>Primer 4 - Sortiranje prema korišćenju procesora</h2>
+
+            <p>
+                Ovom naredbom procesi se sortiraju prema
+                procentu korišćenja procesora.
+            </p>
+
+            <pre><code>top -b -n 1 -o %CPU</code></pre>
+
+            <h3>Izlaz iz terminala:</h3>
+
+            <pre><code>top - 18:48:07 up 2:45, 1 user, load average: 0.52, 0.58, 0.50
+             Tasks: 306 total, 1 running, 305 sleeping, 0 stopped, 0 zombie
+             %Cpu(s): 2.3 us, 1.1 sy, 0.0 ni, 96.6 id, 0.0 wa, 0.0 hi, 0.0 si, 0.0 st
+             MiB Mem : 11087.6 total, 494.9 free, 6316.2 used, 4818.6 buff/cache
+             MiB Swap: 4096.0 total, 4096.0 free, 0.0 used. 4771.4 avail Mem
+
+              PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+              3652 ena       20   0 7073940 310676 152072 S   9.1   2.7  11:37.67 gnome-s+
+                 1 root      20   0   26228  17044  11128 S   0.0   0.2   0:02.51 systemd
+                 2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+                 3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_wo+
+                 4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+                 5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+                 6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+                 7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 pool_wo+
+                 8 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+</code></pre>
+
+            <figure>
+                <img src="slike/top2.png" alt="Sortiranje prema korišćenju procesora">
+                <figcaption>
+                    Slika 4 – Prikaz TOP naredbe u Linux terminalu.
+                </figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>Primer 5 - Kombinovanje TOP naredbe sa drugom naredbom</h2>
+
+            <p>
+                Pomoću znaka | (pipe) rezultat TOP naredbe
+                prosleđuje se naredbi head, koja prikazuje
+                samo prvih 15 redova.
+            </p>
+
+            <pre><code>top -b -n 1 | head -n 15</code></pre>
+
+            <h3>Izlaz iz terminala:</h3>
+
+            
+          <pre><code>top - 18:50:41 up  2:48,  1 user,  load average: 0.40, 0.56, 0.51
+          Tasks: 309 total,   1 running, 308 sleeping,   0 stopped,   0 zombie
+          %Cpu(s):  3.4 us,  2.2 sy,  0.0 ni, 94.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+          MiB Mem :  11087.6 total,    642.6 free,   6159.6 used,   4819.7 buff/cache
+          MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4928.1 avail Mem
+
+           PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+           7110 ena       20   0 4992824 509428 225396 S  18.2   4.5   5:58.16 spotify
+           5072 ena       20   0 2788504 218056 108144 S   9.1   1.9   0:25.74 Privile+
+           15452 ena       20   0   13376   5844   3776 R   9.1   0.1   0:00.02 top
+           1 root      20   0   26228  17044  11128 S   0.0   0.2   0:02.52 systemd
+           2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+           3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_wo+
+           4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+           5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+</code></pre>
+
+
+            <figure>
+                <img src="slike/top3.png" alt="Kombinovanje TOP naredbe sa drugom naredbom">
+                <figcaption>
+                    Slika 5 – Prikaz TOP naredbe sa drugom naredbom u Linux terminalu.
+                </figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>Zaključak praktičnog primera</h2>
+
+            <p>
+                Na osnovu prikazanih primera može se zaključiti
+                da obe naredbe omogućavaju praćenje rada Linux
+                sistema i njegovih aktivnih procesa.
+            </p>
+
+            <p>
+                TOP je jednostavan alat koji prikazuje osnovne
+                informacije, dok HTOP pruža pregledniji i
+                interaktivniji način praćenja sistemskih resursa.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Veb sajt - Uvod u informatiku</p>
+        <p>Tema: T51 - TOP i HTOP</p>
+    </footer>
+
+</body>
+</html>
