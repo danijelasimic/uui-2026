@@ -172,3 +172,19 @@ footer p {
         font-size: 13px;
     }
 }
+
+#uvod {
+    padding: 25px;
+    background-color: #f2f6fa;
+}
+
+.uvodni-deo {
+    margin-bottom: 30px;
+}
+
+
+ol {
+    margin-left: 25px;
+    padding-left: 15px;
+    line-height: 1.8;
+}

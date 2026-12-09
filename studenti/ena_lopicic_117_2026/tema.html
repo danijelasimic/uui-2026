@@ -129,6 +129,162 @@
         </section>
 
         <section>
+            <h2>Load average – prosečno opterećenje sistema</h2>
+
+            <p>
+                Load average predstavlja prosečno opterećenje
+                Linux sistema, odnosno prosečan broj procesa koji
+                čekaju na izvršavanje ili koriste procesor.
+                U zaglavlju TOP-a prikazuju se tri vrednosti.
+            </p>
+
+            <ul>
+                <li><strong>Prva vrednost</strong> – prosečno opterećenje tokom poslednjeg jednog minuta.</li>
+                <li><strong>Druga vrednost</strong> – prosečno opterećenje tokom poslednjih pet minuta.</li>
+                <li><strong>Treća vrednost</strong> – prosečno opterećenje tokom poslednjih petnaest minuta.</li>
+            </ul>
+
+            <p>
+                Vrednosti pomažu da se proceni koliko je sistem
+                opterećen. Njihovo značenje zavisi i od broja
+                procesorskih jezgara računara.
+            </p>
+        </section>
+
+        <section>
+            <h2>RAM i SWAP memorija</h2>
+
+            <p>
+                TOP i HTOP prikazuju informacije o korišćenju
+                memorije, što omogućava praćenje raspoloživih
+                resursa računara.
+            </p>
+
+            <ul>
+                <li>
+                    <strong>RAM</strong> – radna memorija koju sistem
+                    koristi za privremeno čuvanje podataka i
+                    izvršavanje programa.
+                </li>
+
+                <li>
+                    <strong>SWAP</strong> – prostor na disku koji
+                    Linux može koristiti kao dodatnu memoriju
+                    kada RAM nije dovoljan.
+                </li>
+
+                <li>
+                    <strong>Used</strong> – količina trenutno
+                    zauzete memorije.
+                </li>
+
+                <li>
+                    <strong>Free</strong> – količina slobodne memorije.
+                </li>
+
+                <li>
+                    <strong>Available</strong> – procena memorije
+                    koja može biti dostupna za pokretanje novih
+                    programa bez korišćenja SWAP prostora.
+                </li>
+            </ul>
+
+            <p>
+                Praćenjem ovih vrednosti možemo primetiti kada
+                programi zauzimaju veliku količinu memorije i
+                kada sistem počinje intenzivnije da koristi SWAP.
+            </p>
+        </section>
+
+        <section>
+            <h2>Sortiranje procesa</h2>
+
+            <p>
+                TOP i HTOP omogućavaju sortiranje procesa prema
+                različitim kriterijumima. Na taj način možemo
+                lakše pronaći programe koji najviše koriste
+                sistemske resurse.
+            </p>
+
+            <p>
+                U TOP-u se najčešće koriste sledeći tasteri
+                za promenu načina sortiranja:
+            </p>
+
+            <ul>
+                <li><strong>P</strong> – sortiranje prema zauzeću procesora (%CPU).</li>
+                <li><strong>M</strong> – sortiranje prema zauzeću memorije (%MEM).</li>
+                <li><strong>T</strong> – sortiranje prema ukupnom vremenu korišćenja procesora.</li>
+            </ul>
+
+            <p>
+                U HTOP-u se sortiranje može promeniti pritiskom
+                na taster F6, nakon čega se bira željena kolona.
+                Takođe, moguće je izabrati prikaz procesa prema
+                zauzeću procesora ili memorije.
+            </p>
+        </section>
+
+        <section>
+            <h2>Najvažniji tasteri u TOP-u i HTOP-u</h2>
+
+            <table>
+                <tr>
+                    <th>Taster</th>
+                    <th>TOP</th>
+                    <th>HTOP</th>
+                </tr>
+
+                <tr>
+                    <td>Q</td>
+                    <td>Izlazak iz programa.</td>
+                    <td>Izlazak iz programa.</td>
+                </tr>
+
+                <tr>
+                    <td>P</td>
+                    <td>Sortiranje prema zauzeću procesora.</td>
+                    <td>Može se koristiti za izbor prikaza procesora.</td>
+                </tr>
+
+                <tr>
+                    <td>M</td>
+                    <td>Sortiranje prema zauzeću memorije.</td>
+                    <td>Može se koristiti za izbor prikaza memorije.</td>
+                </tr>
+
+                <tr>
+                    <td>F6</td>
+                    <td>Izbor kolone za sortiranje.</td>
+                    <td>Izbor kolone za sortiranje.</td>
+                </tr>
+
+                <tr>
+                    <td>F3</td>
+                    <td>Pretraga procesa.</td>
+                    <td>Pretraga procesa.</td>
+                </tr>
+
+                <tr>
+                    <td>F5</td>
+                    <td>Prikaz procesa u obliku stabla.</td>
+                    <td>Prikaz procesa u obliku stabla.</td>
+                </tr>
+
+                <tr>
+                    <td>F10</td>
+                    <td>Izlazak iz programa.</td>
+                    <td>Izlazak iz programa.</td>
+                </tr>
+            </table>
+
+            <p>
+                Dostupnost pojedinih prečica može zavisiti od
+                verzije programa i podešavanja terminala.
+            </p>
+        </section>
+
+        <section>
             <h2>Česte greške</h2>
 
             <ul>
