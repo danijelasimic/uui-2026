@@ -1,7 +1,7 @@
 # Seminarski rad – TOP i HTOP
 
 **Predmet:** Uvod u informatiku  
-**Student:** Ена Лопичић  
+**Student:** Ena Lopičić 
 **Broj indeksa:** 117/2026  
 **Tema:** T51 – TOP i HTOP (praćenje procesa)
 
