@@ -72,7 +72,7 @@ Tako se radi i u stvarnom svetu: na projektima kao što su Linux, Python ili VS 
 | Šta | Rok |
 |---|---|
 | Prijava teme u tabeli (sa GitHub korisničkim imenom) | **1.9.2027.** |
-| Otvoren Pull Request (predaja) | **7.9.2027.** |
+| Otvoren Pull Request (predaja) | **1.9.2027.** |
 | Code review jednog rada + link u svom `README.md` | **1.9.2027.** |
 
 Ukratko, šta radiš:
